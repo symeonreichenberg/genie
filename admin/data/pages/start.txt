@@ -1,0 +1,6 @@
+Rozcestník pro tvorbu webu larpu Génie noci
+  * [[uvod|Úvod]]
+  * [[o-hre|O hře]]
+  * [[prakticke|Praktické]]
+  * [[autorsky-tym|Autorský tým]]
+  * [[footer|Footer]]

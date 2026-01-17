@@ -1,0 +1,20 @@
+2026-01-13 09:43:20	C:\Users\vojte\Documents\GitHub\chasa\index.php(58)	E_WARNING: Undefined variable $col
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(58): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 58)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(155): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-13 09:43:20	C:\Users\vojte\Documents\GitHub\chasa\index.php(58)	E_WARNING: Trying to access array offset on null
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(58): dokuwiki\ErrorHandler::errorHandler(2, 'Trying to acces...', 'C:\\Users\\vojte\\...', 58)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(155): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-13 09:43:20	C:\Users\vojte\Documents\GitHub\chasa\index.php(60)	E_WARNING: Undefined variable $col
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(60): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 60)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(155): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-13 09:43:20	C:\Users\vojte\Documents\GitHub\chasa\index.php(60)	E_WARNING: Trying to access array offset on null
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(60): dokuwiki\ErrorHandler::errorHandler(2, 'Trying to acces...', 'C:\\Users\\vojte\\...', 60)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(155): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-13 09:43:20	C:\Users\vojte\Documents\GitHub\chasa\index.php(60)	E_WARNING: foreach() argument must be of type array|object, null given
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(60): dokuwiki\ErrorHandler::errorHandler(2, 'foreach() argum...', 'C:\\Users\\vojte\\...', 60)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(155): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}

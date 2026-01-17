@@ -1,0 +1,12 @@
+2026-01-09 13:23:51	C:\Users\vojte\Documents\GitHub\chasa\lib\DokuWikiRenderer.php(36)	ArgumentCountError: call_user_func_array() expects exactly 2 arguments, 1 given
+  #0 C:\Users\vojte\Documents\GitHub\chasa\lib\DokuWikiRenderer.php(36): call_user_func_array(Array)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(20): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #2 {main}
+2026-01-09 13:38:11	C:\Users\vojte\Documents\GitHub\chasa\index.php(44)	E_WARNING: Undefined array key "temata"
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(44): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 44)
+  #1 {main}
+2026-01-09 13:38:11	C:\Users\vojte\Documents\GitHub\chasa\lib\DokuWikiRenderer.php(32)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\chasa/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\lib\DokuWikiRenderer.php(32): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\chasa\index.php(43): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 {main}

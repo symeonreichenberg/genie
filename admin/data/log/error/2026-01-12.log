@@ -1,0 +1,8 @@
+2026-01-12 20:52:49	C:\Users\vojte\Documents\GitHub\chasa\index.php(13)	E_WARNING: Undefined array key "class"
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(13): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 13)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(119): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-12 20:54:11	C:\Users\vojte\Documents\GitHub\chasa\index.php(13)	E_WARNING: Undefined array key "class"
+  #0 C:\Users\vojte\Documents\GitHub\chasa\index.php(13): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 13)
+  #1 C:\Users\vojte\Documents\GitHub\chasa\index.php(119): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
