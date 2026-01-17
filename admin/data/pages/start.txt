@@ -3,4 +3,7 @@ Rozcestník pro tvorbu webu larpu Génie noci
   * [[o-hre|O hře]]
   * [[prakticke|Praktické]]
   * [[autorsky-tym|Autorský tým]]
+    * [[vendula|Vendula Borůvková]]
+    * [[zuzana1|Zuzana Ouhrabková]]
+    * [[zuzana2|Zuzana Šubrtová]]
   * [[footer|Footer]]

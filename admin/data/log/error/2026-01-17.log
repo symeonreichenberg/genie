@@ -185,3 +185,318 @@
   #5 C:\Users\vojte\Documents\GitHub\genie\admin\inc\actions.php(22): dokuwiki\Extension\Event::createAndTrigger('ACTION_HEADERS_...', Array, 'act_sendheaders')
   #6 C:\Users\vojte\Documents\GitHub\genie\admin\doku.php(131): act_dispatch()
   #7 {main}
+2026-01-17 20:30:43	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined variable $row
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:30:43	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Trying to access array offset on null
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Trying to acces...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:30:43	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:30:43	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:30:43	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:30:43	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:31:42	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key "content"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:31:42	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:31:42	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:31:42	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:31:42	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:32:47	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key "content"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:32:47	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:32:47	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:32:47	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:32:47	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:36:20	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key "content"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:36:20	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:36:20	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:36:20	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:36:20	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:37:40	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key "content"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:37:40	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:37:40	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:37:40	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:37:40	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:40:34	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key "content"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:40:34	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:40:34	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:40:35	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:40:35	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(98): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:41:36	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:41:36	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:42:42	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/col.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:42:42	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/col.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:43:03	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/coel.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:43:03	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/coel.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:43:40	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:43:40	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:44:06	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:44:06	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:44:06	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:44:42	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:44:42	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:45:14	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:45:14	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:45:14	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:46:16	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:46:16	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:47:17	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(37): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 37)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(37): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:47:17	C:\Users\vojte\Documents\GitHub\genie\index.php(37)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(80): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:48:18	C:\Users\vojte\Documents\GitHub\genie\index.php(34)	E_WARNING: Undefined array key "id"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(34): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 34)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(81): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:48:18	C:\Users\vojte\Documents\GitHub\genie\index.php(38)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(38): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 38)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(38): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(81): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:48:18	C:\Users\vojte\Documents\GitHub\genie\index.php(38)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(81): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:49:31	C:\Users\vojte\Documents\GitHub\genie\index.php(32)	E_WARNING: Undefined array key "rows"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(32): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:49:31	C:\Users\vojte\Documents\GitHub\genie\index.php(32)	E_WARNING: foreach() argument must be of type array|object, null given
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(32): dokuwiki\ErrorHandler::errorHandler(2, 'foreach() argum...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:49:31	C:\Users\vojte\Documents\GitHub\genie\index.php(32)	E_WARNING: Undefined array key "rows"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(32): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:49:31	C:\Users\vojte\Documents\GitHub\genie\index.php(32)	E_WARNING: foreach() argument must be of type array|object, null given
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(32): dokuwiki\ErrorHandler::errorHandler(2, 'foreach() argum...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:49:31	C:\Users\vojte\Documents\GitHub\genie\index.php(32)	E_WARNING: Undefined array key "rows"
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(32): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:49:31	C:\Users\vojte\Documents\GitHub\genie\index.php(32)	E_WARNING: foreach() argument must be of type array|object, null given
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(32): dokuwiki\ErrorHandler::errorHandler(2, 'foreach() argum...', 'C:\\Users\\vojte\\...', 32)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(76): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:50:03	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined variable $row
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:50:03	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Trying to access array offset on null
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Trying to acces...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:50:03	C:\Users\vojte\Documents\GitHub\genie\index.php(33)	E_WARNING: Undefined array key ""
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(33): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined array...', 'C:\\Users\\vojte\\...', 33)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #2 {main}
+2026-01-17 20:50:03	C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36)	E_WARNING: file_get_contents(C:\Users\vojte\Documents\GitHub\genie/admin/data/pages/): Failed to open stream: No such file or directory
+  #0 [internal function]: dokuwiki\ErrorHandler::errorHandler(2, 'file_get_conten...', 'C:\\Users\\vojte\\...', 36)
+  #1 C:\Users\vojte\Documents\GitHub\genie\lib\DokuWikiRenderer.php(36): file_get_contents('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(32): DokuWikiRenderer->renderPage('C:\\Users\\vojte\\...')
+  #3 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #4 {main}
+2026-01-17 20:50:03	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:50:03	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:50:18	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:50:18	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:53:01	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	E_WARNING: require(C:\Users\vojte\Documents\GitHub\genie/templates/author.php): Failed to open stream: No such file or directory
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(35): dokuwiki\ErrorHandler::errorHandler(2, 'require(C:\\User...', 'C:\\Users\\vojte\\...', 35)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require()
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:53:01	C:\Users\vojte\Documents\GitHub\genie\index.php(35)	Error: Failed opening required 'C:\Users\vojte\Documents\GitHub\genie/templates/author.php' (include_path='.;C:\php\pear')
+  #0 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #1 {main}
+2026-01-17 20:53:40	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:53:40	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
+2026-01-17 20:53:40	C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6)	E_WARNING: Undefined variable $id
+  #0 C:\Users\vojte\Documents\GitHub\genie\templates\section.php(6): dokuwiki\ErrorHandler::errorHandler(2, 'Undefined varia...', 'C:\\Users\\vojte\\...', 6)
+  #1 C:\Users\vojte\Documents\GitHub\genie\index.php(35): require('C:\\Users\\vojte\\...')
+  #2 C:\Users\vojte\Documents\GitHub\genie\index.php(72): renderBlock(Array, Array, Object(DokuWikiRenderer))
+  #3 {main}
